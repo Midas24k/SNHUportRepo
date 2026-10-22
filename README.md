@@ -88,3 +88,41 @@ How did you approach designing software? What techniques or strategies would you
 My approach was to understand the requirements first, identify potential constraints, and then evaluate different solutions before making a recommendation. I used object-oriented programming principles, design patterns, and comparisons of operating system architectures to guide my decisions.
 
 In future projects, I would continue using this structured approach while placing more emphasis on early testing, scalability, and security. I would also make use of diagrams, prototypes, and regular feedback to identify potential issues before development gets too far along. This project reinforced that good software development involves more than writing code. It requires planning, communication, and understanding how individual technical decisions affect the entire application.
+
+## CS 300 Data Structures and Algorithms
+
+Course Overview
+
+Throughout CS 300, I developed a better understanding of how data structures and algorithms influence software performance, organization, and functionality. The projects challenged me to think beyond simply writing code that works and consider how efficiently a program handles information and how easily it can be maintained.
+
+What was the problem you were solving in the projects for this course?
+
+The main problem I worked on was developing a course advising application for the Computer Science department at ABCU. Academic advisors needed a way to load course information, display a complete list of courses in alphanumeric order, and look up individual courses along with their prerequisites.
+
+In Project One, I evaluated different data structures to determine which approach would best support these requirements. In Project Two, I applied that planning to develop a C++ application that could organize and retrieve course information.
+
+How did you approach the problem? Consider why data structures are important to understand.
+
+I approached the problem by breaking down the application requirements and identifying the operations the program needed to perform. I compared vectors, hash tables, and binary search trees, focusing on their run-time performance, memory usage, and ability to organize and retrieve information.
+
+This helped me understand that selecting a data structure is not just about storing information. The choice affects how efficiently an application searches, sorts, and processes data. I also learned that the best solution depends on the specific requirements rather than simply choosing the structure with the fastest individual operation.
+
+How did you overcome any roadblocks you encountered while going through the activities or project?
+
+One of the challenges I encountered was translating pseudocode into working C++ code while keeping the program organized. Reading data from files, validating input, and correctly handling course prerequisites required additional attention.
+
+I worked through these challenges by breaking larger problems into smaller functions, reviewing the program logic, and testing individual operations. I also used feedback from earlier assignments to improve how clearly I documented algorithms and explained my design decisions. This reinforced the importance of testing and making adjustments throughout development rather than waiting until the entire program is complete.
+
+How has your work on this project expanded your approach to designing software and developing programs?
+
+These projects changed how I approach software development by encouraging me to focus more on planning before implementation. Previously, I was more focused on getting a program to produce the expected results. Now, I pay closer attention to how information flows through the application, how different components interact, and how design decisions affect performance.
+
+I also gained a better appreciation for analyzing run-time complexity and memory requirements before selecting an approach. Understanding these trade-offs helps me make more informed decisions when developing applications.
+
+How has your work on this project evolved the way you write programs that are maintainable, readable, and adaptable?
+
+My experience in CS 300 reinforced the importance of writing code that other developers can understand and modify. I became more intentional about using descriptive variable names, separating functionality into manageable functions, and keeping the overall program structure organized.
+
+I also learned the value of input validation, consistent formatting, and documenting important logic. These practices make it easier to identify problems, update functionality, and expand an application without having to rewrite large portions of the code.
+
+Moving forward, I plan to apply these principles to future projects by balancing functionality, efficiency, and maintainability. CS 300 helped me recognize that successful software development is not just about solving the immediate problem, but also about creating a solution that can continue to grow and improve.

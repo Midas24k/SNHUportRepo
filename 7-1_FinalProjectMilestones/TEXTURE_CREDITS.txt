@@ -1,0 +1,6 @@
+wood.png: ambientCG Wood020, 1K-PNG Color map, CC0 1.0. https://ambientcg.com/view?id=Wood020
+brass.png: ambientCG Metal012, 1K-PNG Color map, recolored to antique brass, CC0 1.0. https://ambientcg.com/view?id=Metal012
+fabric.png, steel.png, dark.png, rubber.png: original procedural assets retained from project; CC0 1.0 to the extent rights exist.
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+rubber.png: replacement original 1024 x 1024 procedural grayscale texture.

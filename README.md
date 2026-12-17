@@ -126,3 +126,58 @@ My experience in CS 300 reinforced the importance of writing code that other dev
 I also learned the value of input validation, consistent formatting, and documenting important logic. These practices make it easier to identify problems, update functionality, and expand an application without having to rewrite large portions of the code.
 
 Moving forward, I plan to apply these principles to future projects by balancing functionality, efficiency, and maintainability. CS 300 helped me recognize that successful software development is not just about solving the immediate problem, but also about creating a solution that can continue to grow and improve.
+
+# CS 330: Computational Graphics and Visualization
+
+## Project Overview
+
+This project demonstrates my ability to design and develop an interactive 3D environment using C++, OpenGL, and Visual Studio. Throughout the course, I applied geometric modeling, texture mapping, lighting, camera navigation, and projection techniques to create a functional 3D scene.
+
+## How do I approach designing software?
+
+My approach to designing software begins with understanding the requirements and breaking the project into smaller, manageable components. Working on my 3D scene helped me develop new skills in spatial reasoning, geometric modeling, object placement, texture mapping, and lighting. I learned how individual design decisions influence the appearance, functionality, and overall user experience of an application.
+
+Throughout the project, I followed an incremental design process that involved analyzing a reference image, identifying the necessary objects, constructing their shapes, and gradually introducing textures, lighting, and interactive controls. This approach allowed me to focus on individual requirements without becoming overwhelmed by the entire project. I can apply these same strategies to future software development projects by prioritizing modular design, maintainability, and continuous evaluation.
+
+## How do I approach developing programs?
+
+My approach to developing programs involves breaking complex requirements into smaller tasks, implementing solutions, testing functionality, and making improvements based on the results. During this project, I gained experience working with OpenGL, transformation matrices, shaders, camera controls, and different projection methods. I also incorporated meaningful console logging and navigation instructions to improve usability.
+
+Iteration played a significant role throughout the development process. Each milestone introduced new requirements that built upon the previous implementation. I regularly tested my code, resolved errors, and adjusted the scene to improve its functionality and visual presentation. As the project progressed, I became more intentional about organizing my code, using meaningful naming conventions, separating responsibilities, and validating functionality before introducing additional features.
+
+## How can computer science help me in reaching my goals?
+
+Computational graphics and visualization have expanded my understanding of how mathematical concepts and programming work together to create interactive applications. My experience with coordinate systems, transformation matrices, lighting, and rendering will provide a valuable foundation for future computer science courses involving mathematics, algorithms, simulation, and software development.
+
+Professionally, my goal is to continue developing my skills as a full-stack software developer while leveraging my experience in operations management. The visualization techniques I learned throughout this course can be applied to interactive dashboards, warehouse simulations, operational planning tools, and applications that communicate complex information visually. These skills will help me develop software solutions that are both functional and engaging while improving how users interact with information.
+
+## Technologies Used
+
+- C++
+- OpenGL
+- GLSL
+- GLFW
+- GLEW
+- GLM
+- Microsoft Visual Studio
+
+## Project Features
+
+- Three-dimensional geometric modeling
+- Texture mapping and material properties
+- Ambient, diffuse, and specular lighting
+- Interactive keyboard and mouse navigation
+- Adjustable camera movement speed
+- Perspective and orthographic projection
+- Console navigation instructions and event logging
+
+## Portfolio Artifacts
+
+- 3D Scene Project ZIP
+- Design Decisions Document
+
+## Author
+
+Roderick L. Hughey  
+Southern New Hampshire University  
+Bachelor of Science in Computer Science

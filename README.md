@@ -181,3 +181,62 @@ Professionally, my goal is to continue developing my skills as a full-stack soft
 Roderick L. Hughey  
 Southern New Hampshire University  
 Bachelor of Science in Computer Science
+
+## CS 305: Software Security
+
+Roderick L. Hughey
+Southern New Hampshire University
+
+Project Overview
+
+Artemis Financial is a financial consulting company that develops individualized financial plans for its clients. The company needed assistance identifying security vulnerabilities within its existing software application and implementing security measures to protect sensitive financial information. My responsibility as a software developer for Global Rain was to assess the application, identify potential security risks, and implement appropriate mitigation techniques.
+
+Vulnerability Assessment and Secure Coding
+
+One area where I performed well was identifying vulnerable dependencies through static analysis and reviewing the application for potential security weaknesses. I used OWASP Dependency-Check to identify known vulnerabilities and evaluate their potential impact. Coding securely is important because it protects sensitive information, reduces the risk of cyberattacks, and helps organizations maintain customer trust. Software security also contributes to business continuity and reduces the financial and reputational risks associated with data breaches.
+
+Challenges and Learning Experience
+
+One of the most challenging aspects of the vulnerability assessment was distinguishing legitimate security concerns from potential false positives. Learning how to interpret vulnerability reports, research Common Vulnerabilities and Exposures (CVEs), and determine appropriate mitigation strategies helped me understand that automated security tools still require critical thinking and manual evaluation.
+
+Increasing Layers of Security
+
+I increased the application's layers of security by implementing SHA-256 checksum verification, configuring HTTPS, and working with digital certificates to support encrypted communications. These measures helped address data integrity and confidentiality. In future projects, I would use OWASP Dependency-Check, the OWASP Top 10, the National Vulnerability Database, manual code reviews, and additional security testing tools to assess vulnerabilities and select appropriate mitigation techniques based on risk and severity.
+
+Functional and Security Testing
+
+I evaluated the application's functionality by running the software and testing its security-related features through a web browser. After refactoring the application, I performed additional dependency analysis to evaluate whether the changes introduced new known vulnerabilities. This process reinforced the importance of conducting security testing throughout the software development life cycle rather than treating security as a final development step.
+
+Resources, Tools, and Coding Practices
+
+Throughout this course, I gained experience using Java, Spring Boot, Maven, OWASP Dependency-Check, Java Keytool, SHA-256 hashing, and HTTPS configuration. I also developed a better understanding of dependency management, vulnerability assessment, certificate generation, and secure coding practices. These skills will be valuable in future academic assignments and professional software development projects, particularly when developing applications that handle sensitive customer information.
+
+Professional Portfolio
+
+I would present my completed Artemis Financial Practices for Secure Software Report to potential employers as an example of my ability to identify security vulnerabilities, implement mitigation strategies, and evaluate application security. This project demonstrates my understanding of secure software development and my ability to integrate security practices into the development process. As a full-stack developer, I intend to apply these principles when building web applications, mobile applications, and business automation solutions.
+
+Skills Demonstrated
+
+Secure software development
+
+Vulnerability assessment and mitigation
+
+Static application security analysis
+
+OWASP Dependency-Check
+
+Java and Spring Boot
+
+SHA-256 cryptographic hashing
+
+HTTPS and TLS configuration
+
+Digital certificate generation
+
+Secure dependency management
+
+Software security testing
+
+Portfolio Artifact
+
+Artemis Financial Practices for Secure Software Report (Project Two)

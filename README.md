@@ -239,4 +239,43 @@ Software security testing
 
 Portfolio Artifact
 
-Artemis Financial Practices for Secure Software Report (Project Two)
+Artemis Financial Practices for Secure Software Report (Project Two
+
+# CS 320: Software Test Automation and Quality Assurance
+
+## Project Overview
+
+This repository showcases my work in software testing, automation, and quality assurance. Throughout CS 320, I developed Java-based services and implemented automated unit tests using JUnit to verify functionality, validate software requirements, and identify potential defects. The included artifacts demonstrate my understanding of software development and the importance of incorporating testing throughout the development lifecycle.
+
+## How can I ensure that my code, program, or software is functional and secure?
+
+I can ensure that my software is functional and secure by incorporating testing throughout the development process rather than waiting until development is complete. During this course, I used JUnit to verify functionality, validate input, test boundary conditions, and evaluate how my software responded to invalid data. For example, when developing the contact service, I focused on validating contact IDs, character limits, phone numbers, and required fields. Moving forward, I plan to incorporate automated regression testing, dependency scanning, secure coding practices, and continuous integration into my development workflow. These practices can help identify defects and vulnerabilities before software reaches production.
+
+## How do I interpret user needs and incorporate them into a program?
+
+I interpret user needs by breaking down requirements into specific, measurable, and testable objectives. During Project One, I translated customer requirements into validation rules, service methods, and corresponding unit tests. This approach helped me maintain alignment between the expected functionality and the actual behavior of the software. I also recognize that communication and feedback are essential because requirements can evolve throughout development. My goal is to develop software that not only meets technical specifications but also solves the intended problem and provides value to the user.
+
+## How do I approach designing software?
+
+My approach to software design begins with understanding the problem, identifying requirements, and breaking the application into manageable components. I prioritize modularity, maintainability, efficiency, and scalability while keeping testing in mind throughout development. This course reinforced the importance of designing software that is easy to test and maintain. As a full-stack developer, I intend to apply these principles to future web applications, mobile applications, and business automation solutions. Incorporating automated testing into my development workflow will help me build more reliable software while reducing the likelihood of introducing defects when implementing new features.
+
+## Technologies and Skills Demonstrated
+
+- Java
+- JUnit 5
+- Automated unit testing
+- Software quality assurance
+- Boundary value analysis
+- Input validation
+- Exception handling
+- Requirements-based testing
+- Object-oriented programming
+- Software development lifecycle
+
+## Author
+
+Roderick L. Hughey
+
+Bachelor of Science in Computer Science
+
+Southern New Hampshire University
